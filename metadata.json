@@ -1,0 +1,6 @@
+{
+  "name": "ChessCue — Chess Tactics, Strategy & Puzzle Challenge Trainer",
+  "description": "100% client-side chess tactics, strategy, and endgame puzzle trainer with interactive 8x8 board, gradual hints, mistake review, and shareable WhatsApp challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
